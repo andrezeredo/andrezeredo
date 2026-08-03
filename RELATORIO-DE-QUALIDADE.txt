@@ -1,0 +1,51 @@
+SERRALHERIA AJZ — RELATÓRIO DE QUALIDADE
+Data da revisão: 16/07/2026
+
+VALIDAÇÕES REALIZADAS
+
+[OK] Estrutura HTML analisada.
+[OK] Idioma pt-BR configurado.
+[OK] Apenas um título H1 presente.
+[OK] Identificadores HTML sem duplicidade.
+[OK] Todas as imagens possuem texto alternativo.
+[OK] Google Maps possui título acessível.
+[OK] Links externos abertos em nova aba usam proteção noopener.
+[OK] Arquivos locais referenciados estão presentes.
+[OK] Todas as 13 imagens foram abertas e verificadas.
+[OK] CSS com blocos e chaves equilibrados.
+[OK] JavaScript aprovado na verificação de sintaxe.
+[OK] Menu móvel testado por simulação.
+[OK] Fechamento do menu pela tecla Esc testado.
+[OK] Formulário e geração da mensagem do WhatsApp testados.
+[OK] Atualização automática do ano testada.
+[OK] Manifesto do site validado como JSON.
+[OK] Dois blocos de dados estruturados validados como JSON.
+[OK] Formulário possui limites de preenchimento e campos obrigatórios.
+[OK] Layout preparado para desktop, tablet e celular.
+[OK] Preferência por redução de movimento respeitada.
+[OK] Visualização ampliada dos projetos validada na estrutura HTML.
+[OK] Barra móvel de ligação e WhatsApp validada.
+[OK] robots.txt incluído.
+
+REVISÃO PROFISSIONAL APLICADA
+
+- Identidade industrial em preto, aço e vermelho AJZ.
+- Hierarquia visual e espaçamentos padronizados.
+- Imagens responsivas e otimizadas em WebP.
+- Serviços detalhados e integrados ao orçamento.
+- Galeria em proporções convencionais.
+- Quem Somos com destaque para Desde 2013.
+- Processo de atendimento e diferenciais.
+- Perguntas frequentes com dados estruturados.
+- Formulário integrado ao WhatsApp.
+- Google Maps incorporado e rota externa.
+- Rodapé reorganizado.
+- Navegação móvel acessível e seção ativa no menu.
+- Projetos apresentados como provas de capacidade, sem números ou avaliações fictícias.
+- Ampliação de imagens por janela nativa acessível.
+- Contato móvel fixo e adequado ao uso com o polegar.
+- Transparência sobre o tratamento dos dados do formulário.
+
+RECOMENDAÇÃO APÓS A PUBLICAÇÃO
+
+Realizar uma conferência final no endereço oficial e cadastrar a URL definitiva nas metatags, no sitemap.xml e no Perfil da Empresa no Google.

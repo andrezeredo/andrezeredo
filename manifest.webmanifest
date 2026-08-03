@@ -1,0 +1,17 @@
+{
+  "name": "Serralheria AJZ",
+  "short_name": "AJZ",
+  "description": "Soluções metálicas sob medida em Blumenau e região.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#090909",
+  "icons": [
+    {
+      "src": "imagens/favicon-transparente.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}

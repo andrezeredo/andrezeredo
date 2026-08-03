@@ -1,0 +1,15 @@
+BACKEND RECOMENDADO — SERRALHERIA AJZ
+
+O site entregue funciona sem servidor e prepara o orçamento diretamente no WhatsApp. Isso reduz manutenção e elimina armazenamento desnecessário de dados.
+
+Para uma futura publicação profissional, recomenda-se:
+
+1. Hospedagem HTTPS com domínio próprio.
+2. Formulário no servidor somente se a AJZ quiser receber solicitações também por e-mail.
+3. Validação antispam (honeypot + limite de envios) antes de ativar e-mail.
+4. Registro de consentimento e política de privacidade caso sejam instalados Analytics, Pixel ou outros rastreadores.
+5. Google Search Console e Perfil da Empresa no Google vinculados ao domínio.
+6. Sitemap gerado depois que o endereço definitivo do site for conhecido.
+7. Fotos reais dos projetos com título, tipo de serviço e breve contexto, sem divulgar dados dos clientes.
+
+Não foram adicionados depoimentos, números de projetos ou avaliações fictícias.

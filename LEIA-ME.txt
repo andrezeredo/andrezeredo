@@ -1,0 +1,40 @@
+SERRALHERIA AJZ — SITE PROFISSIONAL
+
+COMO VISUALIZAR
+1. Extraia o arquivo ZIP.
+2. Abra index.html no navegador.
+
+COMO PUBLICAR
+Envie index.html, style.css, script.js, manifest.webmanifest e a pasta imagens para o mesmo diretório da hospedagem.
+
+RECURSOS INCLUÍDOS
+- Layout responsivo para computador, tablet e celular.
+- Logo transparente no cabeçalho, rodapé e favicon.
+- Imagens responsivas em WebP.
+- Formulário que prepara a solicitação no WhatsApp.
+- Menu acessível com suporte à tecla Esc.
+- SEO local e dados estruturados.
+- Serviços, projetos, Quem Somos, diferenciais, processo e contato.
+- Serviços detalhados por aplicação para clientes residenciais, comerciais e industriais.
+- Rodapé reorganizado com navegação, atendimento, endereço e logo em proporção correta.
+- Galeria padronizada em formato horizontal 3:2.
+- Google Maps incorporado na seção de localização, com botão para traçar rota.
+- Logo principal reduzida e limitada ao cabeçalho para evitar sobreposição durante a rolagem.
+- "Desde 2013" destacado na identificação e no texto da seção Quem Somos.
+- Perguntas frequentes com dados estruturados para SEO.
+- Navegação com indicação da seção ativa e menu móvel aprimorado.
+- Limites de preenchimento e alternativa sem JavaScript no formulário.
+- Relatório de qualidade com os testes executados.
+- Título principal redimensionado para melhorar equilíbrio e leitura.
+- Projetos com contexto técnico e visualização ampliada acessível.
+- Barra fixa de ligação e WhatsApp otimizada para celular.
+- Aviso de privacidade: o formulário não armazena os dados preenchidos.
+- robots.txt pronto para indexação.
+- Guia de backend recomendado para a futura publicação.
+
+CONTATO CONFIGURADO
+WhatsApp: (47) 99214-3981
+Endereço: Rua Colatina, 350 — Progresso — Blumenau/SC
+
+OBSERVAÇÃO
+Quando houver domínio e hospedagem, recomenda-se adicionar a URL oficial às metatags, criar sitemap.xml e configurar o perfil da empresa no Google.
